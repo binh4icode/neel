@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="header">Welcome to JavaScript</h1>
+    <p>Score: <span id="score">0</span></p> <!-- Added 0 and closed span tag -->
+    
+    <button id="btn">Click To Earn Score</button>
+    <button id="btn2">Upgrade the clicker</button>
+
+    <script>
+    
+        var mult = 999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999;
+        var score_display = document.getElementById("score");
+
+        // Fixed the selector for the main button
+        var button = document.getElementById("btn"); 
+
+        button.addEventListener("click", () => {
+            // Use the 'mult' variable so the upgrade actually works
+            score = score + mult; 
+            score_display.innerHTML = score;
+        });
+
+        var upgrade_
+
+        var upgrade_clicker = document.getElementById("btn2");
+        upgrade_clicker.addEventListener("click", () => {
+            mult += 1;
+            alert("Upgrade purchased! Now earning " + mult + " per click.");
+        });
+    </script>
+</body>
+</html>

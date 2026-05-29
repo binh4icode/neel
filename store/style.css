@@ -1,0 +1,31 @@
+.navbar {
+background-color: blueviolet !important;
+}
+    
+.carouselIMG{
+    height: 400px;
+    object-fit: cover;
+}
+
+.container {
+    display: flex;
+    gap: 50px;
+    flex-wrap: wrap;
+
+}
+
+body {
+    background-color:blue;
+}
+
+.card-img-top {
+    height: 300px;
+    object-fit: cover;
+}
+.button{
+    color:blue;
+}
+
+.button{
+    color:blueviolet;
+}
